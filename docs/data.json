@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:34:48.057Z",
+  "updated": "2026-11-29T19:07:23.006Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -10,13 +10,13 @@
       "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1574512687105314863",
       "leader": "Magmaa",
       "counts": {
-        "signed": 13,
+        "signed": 14,
         "late": 0,
         "tentative": 2,
         "bench": 0,
         "declined": 1,
         "tanks": 2,
-        "healers": 2
+        "healers": 3
       },
       "signups": [
         {
@@ -29,6 +29,12 @@
           "name": "Cozi",
           "cls": "HUNTER",
           "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Pitbite",
+          "cls": "PRIEST",
+          "role": "H",
           "status": "Y"
         },
         {
@@ -116,9 +122,177 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1574512687105314863^1796058000^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1574512687105314863^bartzen4~Y~D~PALADIN;Cozi~Y~D~HUNTER;Madneskiller~T~D~HUNTER;Kajsija~Y~H~PRIEST;Shisha ♡~T~H~PRIEST;inofe~Y~T~DRUID;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~D~DEATHKNIGHT;Kego~Y~H~DRUID;Sindo~N~D~;Darylegen~Y~D~SHAMAN;Bigbro~Y~D~WARRIOR;purro~Y~T~;<Gortahk>~Y~D~PRIEST;Roaster~Y~D~MAGE;Delastia~Y~D~SHAMAN"
+      "import": "GR1^1574512687105314863^1796058000^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1574512687105314863^bartzen4~Y~D~PALADIN;Cozi~Y~D~HUNTER;Pitbite~Y~H~PRIEST;Madneskiller~T~D~HUNTER;Kajsija~Y~H~PRIEST;Shisha ♡~T~H~PRIEST;inofe~Y~T~DRUID;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~D~DEATHKNIGHT;Kego~Y~H~DRUID;Sindo~N~D~;Darylegen~Y~D~SHAMAN;Bigbro~Y~D~WARRIOR;purro~Y~T~;<Gortahk>~Y~D~PRIEST;Roaster~Y~D~MAGE;Delastia~Y~D~SHAMAN"
+    },
+    {
+      "id": "1576582206242029589",
+      "title": "CORE 1",
+      "start": 1796324400,
+      "size": 25,
+      "link": "https://discord.com/channels/897135062951276604/1561382833270816881/1576582206242029589",
+      "leader": "Magmaa",
+      "counts": {
+        "signed": 4,
+        "late": 0,
+        "tentative": 0,
+        "bench": 0,
+        "declined": 0,
+        "tanks": 0,
+        "healers": 1
+      },
+      "signups": [
+        {
+          "name": "Bigbro",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Kajsija",
+          "cls": "ROGUE",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Akagami",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Magmaa",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        }
+      ],
+      "import": "GR1^1576582206242029589^1796324400^25^CORE 1^https://discord.com/channels/897135062951276604/1561382833270816881/1576582206242029589^Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;Akagami~Y~H~PALADIN;Magmaa~Y~D~MAGE"
+    },
+    {
+      "id": "1576581544095776881",
+      "title": "CORE 2",
+      "start": 1796410800,
+      "size": 25,
+      "link": "https://discord.com/channels/897135062951276604/1561382949608362055/1576581544095776881",
+      "leader": "Magmaa",
+      "counts": {
+        "signed": 4,
+        "late": 0,
+        "tentative": 0,
+        "bench": 0,
+        "declined": 1,
+        "tanks": 0,
+        "healers": 1
+      },
+      "signups": [
+        {
+          "name": "Le Panzer",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
+          "name": "Sepia",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Magmaa",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Kabash",
+          "cls": "PALADIN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Aleksich/Sikislava",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        }
+      ],
+      "import": "GR1^1576581544095776881^1796410800^25^CORE 2^https://discord.com/channels/897135062951276604/1561382949608362055/1576581544095776881^Le Panzer~N~D~;Sepia~Y~H~PALADIN;Magmaa~Y~D~DRUID;Kabash~Y~D~PALADIN;Aleksich/Sikislava~Y~D~MAGE"
+    },
+    {
+      "id": "1576584499863617651",
+      "title": "FIRELANDS 25 man 5-6 HC",
+      "start": 1796497200,
+      "size": 25,
+      "link": "https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651",
+      "leader": "Magmaa",
+      "counts": {
+        "signed": 9,
+        "late": 0,
+        "tentative": 0,
+        "bench": 0,
+        "declined": 0,
+        "tanks": 2,
+        "healers": 1
+      },
+      "signups": [
+        {
+          "name": "Sepia",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Madneskiller",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "purro",
+          "cls": "",
+          "role": "T",
+          "status": "Y"
+        },
+        {
+          "name": "Kajsija",
+          "cls": "",
+          "role": "T",
+          "status": "Y"
+        },
+        {
+          "name": "Kabash",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Magmaa",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Barinka",
+          "cls": "DEATHKNIGHT",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "ZWAR",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Aleksich/Sikislava",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        }
+      ],
+      "import": "GR1^1576584499863617651^1796497200^25^FIRELANDS 25 man 5-6 HC^https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651^Sepia~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;purro~Y~T~;Kajsija~Y~T~;Kabash~Y~D~WARRIOR;Magmaa~Y~D~MAGE;Barinka~Y~D~DEATHKNIGHT;ZWAR~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~MAGE"
     }
   ],
-  "all": "GR1^1574512687105314863^1796058000^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1574512687105314863^bartzen4~Y~D~PALADIN;Cozi~Y~D~HUNTER;Madneskiller~T~D~HUNTER;Kajsija~Y~H~PRIEST;Shisha ♡~T~H~PRIEST;inofe~Y~T~DRUID;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~D~DEATHKNIGHT;Kego~Y~H~DRUID;Sindo~N~D~;Darylegen~Y~D~SHAMAN;Bigbro~Y~D~WARRIOR;purro~Y~T~;<Gortahk>~Y~D~PRIEST;Roaster~Y~D~MAGE;Delastia~Y~D~SHAMAN",
+  "all": "GR1^1574512687105314863^1796058000^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1574512687105314863^bartzen4~Y~D~PALADIN;Cozi~Y~D~HUNTER;Pitbite~Y~H~PRIEST;Madneskiller~T~D~HUNTER;Kajsija~Y~H~PRIEST;Shisha ♡~T~H~PRIEST;inofe~Y~T~DRUID;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~D~DEATHKNIGHT;Kego~Y~H~DRUID;Sindo~N~D~;Darylegen~Y~D~SHAMAN;Bigbro~Y~D~WARRIOR;purro~Y~T~;<Gortahk>~Y~D~PRIEST;Roaster~Y~D~MAGE;Delastia~Y~D~SHAMAN\nGR1^1576582206242029589^1796324400^25^CORE 1^https://discord.com/channels/897135062951276604/1561382833270816881/1576582206242029589^Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;Akagami~Y~H~PALADIN;Magmaa~Y~D~MAGE\nGR1^1576581544095776881^1796410800^25^CORE 2^https://discord.com/channels/897135062951276604/1561382949608362055/1576581544095776881^Le Panzer~N~D~;Sepia~Y~H~PALADIN;Magmaa~Y~D~DRUID;Kabash~Y~D~PALADIN;Aleksich/Sikislava~Y~D~MAGE\nGR1^1576584499863617651^1796497200^25^FIRELANDS 25 man 5-6 HC^https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651^Sepia~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;purro~Y~T~;Kajsija~Y~T~;Kabash~Y~D~WARRIOR;Magmaa~Y~D~MAGE;Barinka~Y~D~DEATHKNIGHT;ZWAR~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~MAGE",
   "problems": []
 }
