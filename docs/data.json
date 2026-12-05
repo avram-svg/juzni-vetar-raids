@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T17:53:46.961Z",
+  "updated": "2026-12-05T23:57:40.384Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -134,12 +134,6 @@
           "status": "Y"
         },
         {
-          "name": "Playa89`",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
           "name": "Dzonixx",
           "cls": "ROGUE",
           "role": "D",
@@ -167,6 +161,12 @@
           "name": "Metalac",
           "cls": "DRUID",
           "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Playa89`",
+          "cls": "PRIEST",
+          "role": "H",
           "status": "Y"
         },
         {
@@ -254,7 +254,7 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1576584499863617651^1796497200^25^FIRELANDS 25 man 5-6 HC^https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651^Kyōka Suigetsu~Y~D~DRUID;Kaspian~Y~H~PRIEST;Zarael~Y~D~SHAMAN;Kaelis~Y~D~MAGE;Madneskiller~Y~D~HUNTER;WK~Y~D~WARLOCK;velikistrumf~Y~D~SHAMAN;inofe~Y~H~PRIEST;BELDY.ru~T~D~MAGE;PARTY~T~T~PALADIN;ZWAR~Y~D~SHAMAN;Aleksich/Sikislava~Y~D~MAGE;GG~Y~D~HUNTER;Sindo~Y~H~SHAMAN;Rode~Y~D~HUNTER;Roaster~Y~D~MAGE;Arma~T~T~DRUID;Medeluxe~Y~D~WARRIOR;Tankei~Y~D~SHAMAN;Playa89`~Y~H~PRIEST;Dzonixx~Y~D~ROGUE;Pitbite~T~D~WARRIOR;𝓶𝓮𝓱𝓭𝓲~Y~H~PALADIN;Rott~T~D~MAGE;Metalac~Y~D~DRUID;Ruthelone~Y~D~DRUID;SsargerasS~Y~D~PALADIN;Racko1985~Y~D~PALADIN;Barinka~Y~D~DEATHKNIGHT;Rekkles~T~D~HUNTER;Method~Y~D~MAGE;Kego~N~D~PRIEST;Sepia~Y~H~PALADIN;Magmaa~Y~D~MAGE;2Ez~Y~H~DRUID;purro~Y~T~;Delastia~Y~H~PALADIN;Kajsija~Y~T~;Kabash~Y~D~WARRIOR"
+      "import": "GR1^1576584499863617651^1796497200^25^FIRELANDS 25 man 5-6 HC^https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651^Kyōka Suigetsu~Y~D~DRUID;Kaspian~Y~H~PRIEST;Zarael~Y~D~SHAMAN;Kaelis~Y~D~MAGE;Madneskiller~Y~D~HUNTER;WK~Y~D~WARLOCK;velikistrumf~Y~D~SHAMAN;inofe~Y~H~PRIEST;BELDY.ru~T~D~MAGE;PARTY~T~T~PALADIN;ZWAR~Y~D~SHAMAN;Aleksich/Sikislava~Y~D~MAGE;GG~Y~D~HUNTER;Sindo~Y~H~SHAMAN;Rode~Y~D~HUNTER;Roaster~Y~D~MAGE;Arma~T~T~DRUID;Medeluxe~Y~D~WARRIOR;Tankei~Y~D~SHAMAN;Dzonixx~Y~D~ROGUE;Pitbite~T~D~WARRIOR;𝓶𝓮𝓱𝓭𝓲~Y~H~PALADIN;Rott~T~D~MAGE;Metalac~Y~D~DRUID;Playa89`~Y~H~PRIEST;Ruthelone~Y~D~DRUID;SsargerasS~Y~D~PALADIN;Racko1985~Y~D~PALADIN;Barinka~Y~D~DEATHKNIGHT;Rekkles~T~D~HUNTER;Method~Y~D~MAGE;Kego~N~D~PRIEST;Sepia~Y~H~PALADIN;Magmaa~Y~D~MAGE;2Ez~Y~H~DRUID;purro~Y~T~;Delastia~Y~H~PALADIN;Kajsija~Y~T~;Kabash~Y~D~WARRIOR"
     },
     {
       "id": "1577251020189470821",
@@ -264,9 +264,9 @@
       "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1577251020189470821",
       "leader": "Magmaa",
       "counts": {
-        "signed": 12,
+        "signed": 13,
         "late": 0,
-        "tentative": 6,
+        "tentative": 5,
         "bench": 0,
         "declined": 2,
         "tanks": 2,
@@ -282,6 +282,12 @@
         {
           "name": "Delastia",
           "cls": "SHAMAN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "<Gortahk>",
+          "cls": "PRIEST",
           "role": "D",
           "status": "Y"
         },
@@ -340,12 +346,6 @@
           "status": "Y"
         },
         {
-          "name": "<Gortahk>",
-          "cls": "PRIEST",
-          "role": "D",
-          "status": "T"
-        },
-        {
           "name": "Roaster",
           "cls": "MAGE",
           "role": "D",
@@ -394,7 +394,7 @@
           "status": "T"
         }
       ],
-      "import": "GR1^1577251020189470821^1796662800^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1577251020189470821^Sepia~Y~H~PALADIN;Delastia~Y~D~SHAMAN;Kego~N~D~PRIEST;inofe~Y~T~DRUID;PARTY~T~T~PALADIN;Itsdarknesstime 💖💛💙~Y~D~MAGE;Metalac~T~H~PALADIN;2Ez~Y~H~PALADIN;SsargerasS~Y~D~DEATHKNIGHT;purro~Y~D~ROGUE;Cozi~Y~D~HUNTER;<Gortahk>~T~D~PRIEST;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Barinka~Y~T~;Arma~T~H~PRIEST;Pitbite~T~D~WARRIOR;wojkox~Y~D~WARRIOR;Magmaa~N~D~MAGE;Magoc~T~D~MAGE"
+      "import": "GR1^1577251020189470821^1796662800^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1577251020189470821^Sepia~Y~H~PALADIN;Delastia~Y~D~SHAMAN;<Gortahk>~Y~D~PRIEST;Kego~N~D~PRIEST;inofe~Y~T~DRUID;PARTY~T~T~PALADIN;Itsdarknesstime 💖💛💙~Y~D~MAGE;Metalac~T~H~PALADIN;2Ez~Y~H~PALADIN;SsargerasS~Y~D~DEATHKNIGHT;purro~Y~D~ROGUE;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Barinka~Y~T~;Arma~T~H~PRIEST;Pitbite~T~D~WARRIOR;wojkox~Y~D~WARRIOR;Magmaa~N~D~MAGE;Magoc~T~D~MAGE"
     },
     {
       "id": "1577305464142561446",
@@ -753,6 +753,6 @@
       "import": "GR1^1577305464142561446^1796911200^25^DRAGON SOUL ROSTER C1-C2-C3^https://discord.com/channels/897135062951276604/1535015458158153929/1577305464142561446^Kabash~Y~T~;Madneskiller~Y~D~DRUID;Kego~Y~D~PRIEST;Magmaa~Y~D~DRUID;Method~Y~H~PRIEST;purro~Y~D~ROGUE;mortalle~Y~D~ROGUE;awsome~Y~D~PALADIN;Zarael~Y~D~SHAMAN;Rode~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kego~Y~D~WARLOCK;Arma~Y~D~SHAMAN;Madneskiller~Y~T~;BataDrvo~N~D~;bartzen4~Y~D~PALADIN;Sepia~Y~H~PALADIN;GG~Y~D~HUNTER;2Ez~Y~H~DRUID;Delastia~Y~H~PALADIN;inofe~Y~H~PRIEST;GG~Y~D~WARRIOR;PARTY~Y~T~PALADIN;Pitbite~Y~T~;PARTY~Y~T~;Kego~Y~D~SHAMAN;Kyōka Suigetsu~Y~D~DRUID;2Ez~Y~H~PALADIN;GG~Y~H~PRIEST;inofe~Y~T~DRUID;Arma~Y~D~ROGUE;Barinka~Y~T~;Akagami~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Arma~Y~D~DRUID;Akagami~Y~D~MAGE;Kajsija~Y~D~WARRIOR;Dupence~Y~D~MAGE;Metalac~Y~D~DRUID;purro~Y~T~;Barinka~Y~D~DEATHKNIGHT;Kabash~Y~D~PRIEST;Roaster~Y~D~MAGE;Kabash~Y~D~WARRIOR;Assassins~Y~D~HUNTER;Pitbite~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~ROGUE;SsargerasS~Y~D~PALADIN;Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;inofe~Y~T~;Delastia~Y~D~SHAMAN;Magmaa~Y~D~SHAMAN;Barinka~Y~H~PALADIN;Magmaa~Y~D~MAGE;Kajsija~Y~D~MAGE"
     }
   ],
-  "all": "GR1^1576584499863617651^1796497200^25^FIRELANDS 25 man 5-6 HC^https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651^Kyōka Suigetsu~Y~D~DRUID;Kaspian~Y~H~PRIEST;Zarael~Y~D~SHAMAN;Kaelis~Y~D~MAGE;Madneskiller~Y~D~HUNTER;WK~Y~D~WARLOCK;velikistrumf~Y~D~SHAMAN;inofe~Y~H~PRIEST;BELDY.ru~T~D~MAGE;PARTY~T~T~PALADIN;ZWAR~Y~D~SHAMAN;Aleksich/Sikislava~Y~D~MAGE;GG~Y~D~HUNTER;Sindo~Y~H~SHAMAN;Rode~Y~D~HUNTER;Roaster~Y~D~MAGE;Arma~T~T~DRUID;Medeluxe~Y~D~WARRIOR;Tankei~Y~D~SHAMAN;Playa89`~Y~H~PRIEST;Dzonixx~Y~D~ROGUE;Pitbite~T~D~WARRIOR;𝓶𝓮𝓱𝓭𝓲~Y~H~PALADIN;Rott~T~D~MAGE;Metalac~Y~D~DRUID;Ruthelone~Y~D~DRUID;SsargerasS~Y~D~PALADIN;Racko1985~Y~D~PALADIN;Barinka~Y~D~DEATHKNIGHT;Rekkles~T~D~HUNTER;Method~Y~D~MAGE;Kego~N~D~PRIEST;Sepia~Y~H~PALADIN;Magmaa~Y~D~MAGE;2Ez~Y~H~DRUID;purro~Y~T~;Delastia~Y~H~PALADIN;Kajsija~Y~T~;Kabash~Y~D~WARRIOR\nGR1^1577251020189470821^1796662800^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1577251020189470821^Sepia~Y~H~PALADIN;Delastia~Y~D~SHAMAN;Kego~N~D~PRIEST;inofe~Y~T~DRUID;PARTY~T~T~PALADIN;Itsdarknesstime 💖💛💙~Y~D~MAGE;Metalac~T~H~PALADIN;2Ez~Y~H~PALADIN;SsargerasS~Y~D~DEATHKNIGHT;purro~Y~D~ROGUE;Cozi~Y~D~HUNTER;<Gortahk>~T~D~PRIEST;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Barinka~Y~T~;Arma~T~H~PRIEST;Pitbite~T~D~WARRIOR;wojkox~Y~D~WARRIOR;Magmaa~N~D~MAGE;Magoc~T~D~MAGE\nGR1^1577305464142561446^1796911200^25^DRAGON SOUL ROSTER C1-C2-C3^https://discord.com/channels/897135062951276604/1535015458158153929/1577305464142561446^Kabash~Y~T~;Madneskiller~Y~D~DRUID;Kego~Y~D~PRIEST;Magmaa~Y~D~DRUID;Method~Y~H~PRIEST;purro~Y~D~ROGUE;mortalle~Y~D~ROGUE;awsome~Y~D~PALADIN;Zarael~Y~D~SHAMAN;Rode~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kego~Y~D~WARLOCK;Arma~Y~D~SHAMAN;Madneskiller~Y~T~;BataDrvo~N~D~;bartzen4~Y~D~PALADIN;Sepia~Y~H~PALADIN;GG~Y~D~HUNTER;2Ez~Y~H~DRUID;Delastia~Y~H~PALADIN;inofe~Y~H~PRIEST;GG~Y~D~WARRIOR;PARTY~Y~T~PALADIN;Pitbite~Y~T~;PARTY~Y~T~;Kego~Y~D~SHAMAN;Kyōka Suigetsu~Y~D~DRUID;2Ez~Y~H~PALADIN;GG~Y~H~PRIEST;inofe~Y~T~DRUID;Arma~Y~D~ROGUE;Barinka~Y~T~;Akagami~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Arma~Y~D~DRUID;Akagami~Y~D~MAGE;Kajsija~Y~D~WARRIOR;Dupence~Y~D~MAGE;Metalac~Y~D~DRUID;purro~Y~T~;Barinka~Y~D~DEATHKNIGHT;Kabash~Y~D~PRIEST;Roaster~Y~D~MAGE;Kabash~Y~D~WARRIOR;Assassins~Y~D~HUNTER;Pitbite~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~ROGUE;SsargerasS~Y~D~PALADIN;Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;inofe~Y~T~;Delastia~Y~D~SHAMAN;Magmaa~Y~D~SHAMAN;Barinka~Y~H~PALADIN;Magmaa~Y~D~MAGE;Kajsija~Y~D~MAGE",
+  "all": "GR1^1576584499863617651^1796497200^25^FIRELANDS 25 man 5-6 HC^https://discord.com/channels/897135062951276604/1516956742603243722/1576584499863617651^Kyōka Suigetsu~Y~D~DRUID;Kaspian~Y~H~PRIEST;Zarael~Y~D~SHAMAN;Kaelis~Y~D~MAGE;Madneskiller~Y~D~HUNTER;WK~Y~D~WARLOCK;velikistrumf~Y~D~SHAMAN;inofe~Y~H~PRIEST;BELDY.ru~T~D~MAGE;PARTY~T~T~PALADIN;ZWAR~Y~D~SHAMAN;Aleksich/Sikislava~Y~D~MAGE;GG~Y~D~HUNTER;Sindo~Y~H~SHAMAN;Rode~Y~D~HUNTER;Roaster~Y~D~MAGE;Arma~T~T~DRUID;Medeluxe~Y~D~WARRIOR;Tankei~Y~D~SHAMAN;Dzonixx~Y~D~ROGUE;Pitbite~T~D~WARRIOR;𝓶𝓮𝓱𝓭𝓲~Y~H~PALADIN;Rott~T~D~MAGE;Metalac~Y~D~DRUID;Playa89`~Y~H~PRIEST;Ruthelone~Y~D~DRUID;SsargerasS~Y~D~PALADIN;Racko1985~Y~D~PALADIN;Barinka~Y~D~DEATHKNIGHT;Rekkles~T~D~HUNTER;Method~Y~D~MAGE;Kego~N~D~PRIEST;Sepia~Y~H~PALADIN;Magmaa~Y~D~MAGE;2Ez~Y~H~DRUID;purro~Y~T~;Delastia~Y~H~PALADIN;Kajsija~Y~T~;Kabash~Y~D~WARRIOR\nGR1^1577251020189470821^1796662800^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1577251020189470821^Sepia~Y~H~PALADIN;Delastia~Y~D~SHAMAN;<Gortahk>~Y~D~PRIEST;Kego~N~D~PRIEST;inofe~Y~T~DRUID;PARTY~T~T~PALADIN;Itsdarknesstime 💖💛💙~Y~D~MAGE;Metalac~T~H~PALADIN;2Ez~Y~H~PALADIN;SsargerasS~Y~D~DEATHKNIGHT;purro~Y~D~ROGUE;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Barinka~Y~T~;Arma~T~H~PRIEST;Pitbite~T~D~WARRIOR;wojkox~Y~D~WARRIOR;Magmaa~N~D~MAGE;Magoc~T~D~MAGE\nGR1^1577305464142561446^1796911200^25^DRAGON SOUL ROSTER C1-C2-C3^https://discord.com/channels/897135062951276604/1535015458158153929/1577305464142561446^Kabash~Y~T~;Madneskiller~Y~D~DRUID;Kego~Y~D~PRIEST;Magmaa~Y~D~DRUID;Method~Y~H~PRIEST;purro~Y~D~ROGUE;mortalle~Y~D~ROGUE;awsome~Y~D~PALADIN;Zarael~Y~D~SHAMAN;Rode~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kego~Y~D~WARLOCK;Arma~Y~D~SHAMAN;Madneskiller~Y~T~;BataDrvo~N~D~;bartzen4~Y~D~PALADIN;Sepia~Y~H~PALADIN;GG~Y~D~HUNTER;2Ez~Y~H~DRUID;Delastia~Y~H~PALADIN;inofe~Y~H~PRIEST;GG~Y~D~WARRIOR;PARTY~Y~T~PALADIN;Pitbite~Y~T~;PARTY~Y~T~;Kego~Y~D~SHAMAN;Kyōka Suigetsu~Y~D~DRUID;2Ez~Y~H~PALADIN;GG~Y~H~PRIEST;inofe~Y~T~DRUID;Arma~Y~D~ROGUE;Barinka~Y~T~;Akagami~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Arma~Y~D~DRUID;Akagami~Y~D~MAGE;Kajsija~Y~D~WARRIOR;Dupence~Y~D~MAGE;Metalac~Y~D~DRUID;purro~Y~T~;Barinka~Y~D~DEATHKNIGHT;Kabash~Y~D~PRIEST;Roaster~Y~D~MAGE;Kabash~Y~D~WARRIOR;Assassins~Y~D~HUNTER;Pitbite~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~ROGUE;SsargerasS~Y~D~PALADIN;Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;inofe~Y~T~;Delastia~Y~D~SHAMAN;Magmaa~Y~D~SHAMAN;Barinka~Y~H~PALADIN;Magmaa~Y~D~MAGE;Kajsija~Y~D~MAGE",
   "problems": []
 }
