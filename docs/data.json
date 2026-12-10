@@ -1,417 +1,7 @@
 {
-  "updated": "2026-12-10T05:37:52.356Z",
+  "updated": "2026-12-10T22:23:52.940Z",
   "server": "897135062951276604",
   "raids": [
-    {
-      "id": "1577305464142561446",
-      "title": "DRAGON SOUL ROSTER C1-C2-C3",
-      "start": 1796911200,
-      "size": 25,
-      "link": "https://discord.com/channels/897135062951276604/1535015458158153929/1577305464142561446",
-      "leader": "Magmaa",
-      "counts": {
-        "signed": 64,
-        "late": 0,
-        "tentative": 0,
-        "bench": 0,
-        "declined": 1,
-        "tanks": 9,
-        "healers": 11
-      },
-      "signups": [
-        {
-          "name": "Empty so called Gaymer",
-          "cls": "PRIEST",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kabash",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Madneskiller",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kego",
-          "cls": "PRIEST",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Magmaa",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Method",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "purro",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "mortalle",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "awsome",
-          "cls": "PALADIN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Zarael",
-          "cls": "SHAMAN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Rode",
-          "cls": "HUNTER",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Rott",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kego",
-          "cls": "WARLOCK",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Arma",
-          "cls": "SHAMAN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Empty so called Gaymer",
-          "cls": "WARLOCK",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Madneskiller",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Magoc",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "BataDrvo",
-          "cls": "",
-          "role": "D",
-          "status": "N"
-        },
-        {
-          "name": "bartzen4",
-          "cls": "PALADIN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Sepia",
-          "cls": "PALADIN",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "GG",
-          "cls": "HUNTER",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "2Ez",
-          "cls": "DRUID",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "Lebmekani",
-          "cls": "HUNTER",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Delastia",
-          "cls": "PALADIN",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "Magoc",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "inofe",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "GG",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "PARTY",
-          "cls": "PALADIN",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Kaspian",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "Pitbite",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "PARTY",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Kego",
-          "cls": "SHAMAN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Empty so called Gaymer",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kyōka Suigetsu",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kyōka Suigetsu",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "2Ez",
-          "cls": "PALADIN",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "GG",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "inofe",
-          "cls": "DRUID",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Arma",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Barinka",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Akagami",
-          "cls": "PALADIN",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "Madneskiller",
-          "cls": "HUNTER",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Arma",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Akagami",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kajsija",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Dupence",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Metalac",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "purro",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Kaspian",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Barinka",
-          "cls": "DEATHKNIGHT",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kabash",
-          "cls": "PRIEST",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Roaster",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kabash",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Assassins",
-          "cls": "HUNTER",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Pitbite",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Aleksich/Sikislava",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "SsargerasS",
-          "cls": "PALADIN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Bigbro",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kajsija",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "inofe",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
-          "name": "Delastia",
-          "cls": "SHAMAN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Magmaa",
-          "cls": "SHAMAN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Barinka",
-          "cls": "PALADIN",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "Magmaa",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Kajsija",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        }
-      ],
-      "import": "GR1^1577305464142561446^1796911200^25^DRAGON SOUL ROSTER C1-C2-C3^https://discord.com/channels/897135062951276604/1535015458158153929/1577305464142561446^Empty so called Gaymer~Y~D~PRIEST;Kabash~Y~T~;Madneskiller~Y~D~DRUID;Kego~Y~D~PRIEST;Magmaa~Y~D~DRUID;Method~Y~H~PRIEST;purro~Y~D~ROGUE;mortalle~Y~D~ROGUE;awsome~Y~D~PALADIN;Zarael~Y~D~SHAMAN;Rode~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kego~Y~D~WARLOCK;Arma~Y~D~SHAMAN;Empty so called Gaymer~Y~D~WARLOCK;Madneskiller~Y~T~;Magoc~Y~D~WARRIOR;BataDrvo~N~D~;bartzen4~Y~D~PALADIN;Sepia~Y~H~PALADIN;GG~Y~D~HUNTER;2Ez~Y~H~DRUID;Lebmekani~Y~D~HUNTER;Delastia~Y~H~PALADIN;Magoc~Y~H~PRIEST;inofe~Y~H~PRIEST;GG~Y~D~WARRIOR;PARTY~Y~T~PALADIN;Kaspian~Y~H~PRIEST;Pitbite~Y~T~;PARTY~Y~T~;Kego~Y~D~SHAMAN;Empty so called Gaymer~Y~D~DRUID;Kyōka Suigetsu~Y~D~ROGUE;Kyōka Suigetsu~Y~D~DRUID;2Ez~Y~H~PALADIN;GG~Y~H~PRIEST;inofe~Y~T~DRUID;Arma~Y~D~ROGUE;Barinka~Y~T~;Akagami~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Arma~Y~D~DRUID;Akagami~Y~D~MAGE;Kajsija~Y~D~WARRIOR;Dupence~Y~D~MAGE;Metalac~Y~D~DRUID;purro~Y~T~;Kaspian~Y~D~DRUID;Barinka~Y~D~DEATHKNIGHT;Kabash~Y~D~PRIEST;Roaster~Y~D~MAGE;Kabash~Y~D~WARRIOR;Assassins~Y~D~HUNTER;Pitbite~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~ROGUE;SsargerasS~Y~D~PALADIN;Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;inofe~Y~T~;Delastia~Y~D~SHAMAN;Magmaa~Y~D~SHAMAN;Barinka~Y~H~PALADIN;Magmaa~Y~D~MAGE;Kajsija~Y~D~MAGE"
-    },
     {
       "id": "1579492875488600155",
       "title": "Core 2",
@@ -422,13 +12,19 @@
       "counts": {
         "signed": 12,
         "late": 0,
-        "tentative": 0,
+        "tentative": 2,
         "bench": 0,
         "declined": 4,
         "tanks": 2,
         "healers": 4
       },
       "signups": [
+        {
+          "name": "Kabash",
+          "cls": "",
+          "role": "D",
+          "status": "T"
+        },
         {
           "name": "inofe",
           "cls": "PRIEST",
@@ -502,6 +98,12 @@
           "status": "Y"
         },
         {
+          "name": "Kego",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "T"
+        },
+        {
           "name": "amulet",
           "cls": "DRUID",
           "role": "T",
@@ -526,7 +128,7 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1579492875488600155^1796929200^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1579492875488600155^inofe~Y~H~PRIEST;Akagami~N~D~;Sepia~Y~H~PALADIN;2Ez~Y~H~DRUID;Empty so called Gaymer~Y~D~DRUID;purro~Y~T~;Kajsija~Y~D~WARRIOR;Magoc~N~D~;Itsdarknesstime 💖💛💙~Y~D~MAGE;SsargerasS~Y~D~PALADIN;Le Panzer~N~D~;BELDY.ru~Y~D~MAGE;amulet~Y~T~DRUID;Pitbite~Y~H~PRIEST;Barinka~N~D~;Magmaa~Y~D~SHAMAN"
+      "import": "GR1^1579492875488600155^1796929200^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1579492875488600155^Kabash~T~D~;inofe~Y~H~PRIEST;Akagami~N~D~;Sepia~Y~H~PALADIN;2Ez~Y~H~DRUID;Empty so called Gaymer~Y~D~DRUID;purro~Y~T~;Kajsija~Y~D~WARRIOR;Magoc~N~D~;Itsdarknesstime 💖💛💙~Y~D~MAGE;SsargerasS~Y~D~PALADIN;Le Panzer~N~D~;BELDY.ru~Y~D~MAGE;Kego~T~D~HUNTER;amulet~Y~T~DRUID;Pitbite~Y~H~PRIEST;Barinka~N~D~;Magmaa~Y~D~SHAMAN"
     },
     {
       "id": "1579949115964522518",
@@ -536,13 +138,13 @@
       "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1579949115964522518",
       "leader": "Magmaa",
       "counts": {
-        "signed": 3,
+        "signed": 6,
         "late": 0,
-        "tentative": 1,
-        "bench": 0,
+        "tentative": 2,
+        "bench": 1,
         "declined": 2,
         "tanks": 0,
-        "healers": 1
+        "healers": 2
       },
       "signups": [
         {
@@ -552,8 +154,32 @@
           "status": "Y"
         },
         {
-          "name": "Barinka",
-          "cls": "DEATHKNIGHT",
+          "name": "inofe",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Roaster",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "T"
+        },
+        {
+          "name": "Delastia",
+          "cls": "SHAMAN",
+          "role": "D",
+          "status": "B"
+        },
+        {
+          "name": "GG",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "liquidsoul",
+          "cls": "DRUID",
           "role": "D",
           "status": "Y"
         },
@@ -562,6 +188,12 @@
           "cls": "",
           "role": "D",
           "status": "N"
+        },
+        {
+          "name": "Barinka",
+          "cls": "DEATHKNIGHT",
+          "role": "D",
+          "status": "Y"
         },
         {
           "name": "SandStormx",
@@ -582,7 +214,7 @@
           "status": "N"
         }
       ],
-      "import": "GR1^1579949115964522518^1797012000^25^Core 3 fresh^https://discord.com/channels/897135062951276604/1535015126803939498/1579949115964522518^Bigbro~Y~D~WARRIOR;Barinka~Y~D~DEATHKNIGHT;Gortahk~N~D~;SandStormx~Y~H~PRIEST;amulet~T~D~DRUID;Empty so called Gaymer~N~D~"
+      "import": "GR1^1579949115964522518^1797012000^25^Core 3 fresh^https://discord.com/channels/897135062951276604/1535015126803939498/1579949115964522518^Bigbro~Y~D~WARRIOR;inofe~Y~H~PALADIN;Roaster~T~D~MAGE;Delastia~B~D~SHAMAN;GG~Y~D~HUNTER;liquidsoul~Y~D~DRUID;Gortahk~N~D~;Barinka~Y~D~DEATHKNIGHT;SandStormx~Y~H~PRIEST;amulet~T~D~DRUID;Empty so called Gaymer~N~D~"
     },
     {
       "id": "1579493189633708116",
@@ -592,21 +224,15 @@
       "link": "https://discord.com/channels/897135062951276604/1516956742603243722/1579493189633708116",
       "leader": "Magmaa",
       "counts": {
-        "signed": 19,
+        "signed": 26,
         "late": 0,
         "tentative": 3,
         "bench": 0,
-        "declined": 1,
+        "declined": 2,
         "tanks": 3,
         "healers": 5
       },
       "signups": [
-        {
-          "name": "Kaelis",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
         {
           "name": "inofe",
           "cls": "PRIEST",
@@ -632,6 +258,96 @@
           "status": "Y"
         },
         {
+          "name": "Delastia",
+          "cls": "SHAMAN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Aleksich/Sikislava",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Sepia",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "liquidsoul",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Xantares",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Akagami",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Winterss/Igwt",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Kego",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
+          "name": "SsargerasS",
+          "cls": "PALADIN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Metalac",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "T"
+        },
+        {
+          "name": "Magoc",
+          "cls": "PRIEST",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Semmy",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "T"
+        },
+        {
+          "name": "Madneskiller",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Kaelis",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Zarael",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
           "name": "purro",
           "cls": "ROGUE",
           "role": "D",
@@ -644,15 +360,9 @@
           "status": "T"
         },
         {
-          "name": "Aleksich/Sikislava",
-          "cls": "MAGE",
+          "name": "velikistrumf",
+          "cls": "SHAMAN",
           "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Sepia",
-          "cls": "PALADIN",
-          "role": "H",
           "status": "Y"
         },
         {
@@ -674,20 +384,14 @@
           "status": "Y"
         },
         {
-          "name": "2Ez",
-          "cls": "DRUID",
-          "role": "H",
+          "name": "Sliane",
+          "cls": "SHAMAN",
+          "role": "D",
           "status": "Y"
         },
         {
-          "name": "Kego",
-          "cls": "",
-          "role": "D",
-          "status": "N"
-        },
-        {
-          "name": "SsargerasS",
-          "cls": "PALADIN",
+          "name": "2Ez",
+          "cls": "WARLOCK",
           "role": "D",
           "status": "Y"
         },
@@ -698,38 +402,14 @@
           "status": "Y"
         },
         {
-          "name": "Metalac",
-          "cls": "DRUID",
-          "role": "D",
-          "status": "T"
-        },
-        {
           "name": "Kajsija",
           "cls": "",
           "role": "T",
           "status": "Y"
         },
         {
-          "name": "Magoc",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
           "name": "Magmaa",
           "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Semmy",
-          "cls": "WARRIOR",
-          "role": "D",
-          "status": "T"
-        },
-        {
-          "name": "Madneskiller",
-          "cls": "DRUID",
           "role": "D",
           "status": "Y"
         },
@@ -740,7 +420,7 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1579493189633708116^1797188400^25^FIRELANDS 25 MAN 6HC^https://discord.com/channels/897135062951276604/1516956742603243722/1579493189633708116^Kaelis~Y~D~MAGE;inofe~Y~H~PRIEST;Rode~Y~D~HUNTER;Arma~Y~T~DRUID;Nomade~Y~D~PALADIN;purro~Y~D~ROGUE;BELDY.ru~T~D~MAGE;Aleksich/Sikislava~Y~D~MAGE;Sepia~Y~H~PALADIN;Ruthelone~Y~D~DRUID;Kabash~Y~T~;Barinka~Y~D~DEATHKNIGHT;2Ez~Y~H~DRUID;Kego~N~D~;SsargerasS~Y~D~PALADIN;GG~Y~D~HUNTER;Metalac~T~D~DRUID;Kajsija~Y~T~;Magoc~Y~H~PRIEST;Magmaa~Y~D~MAGE;Semmy~T~D~WARRIOR;Madneskiller~Y~D~DRUID;Pitbite~Y~H~PRIEST"
+      "import": "GR1^1579493189633708116^1797188400^25^FIRELANDS 25 MAN 6HC^https://discord.com/channels/897135062951276604/1516956742603243722/1579493189633708116^inofe~Y~H~PRIEST;Rode~Y~D~HUNTER;Arma~Y~T~DRUID;Nomade~Y~D~PALADIN;Delastia~Y~D~SHAMAN;Aleksich/Sikislava~Y~D~MAGE;Sepia~Y~H~PALADIN;liquidsoul~Y~D~DRUID;Xantares~Y~D~HUNTER;Akagami~Y~D~MAGE;Winterss/Igwt~Y~H~PALADIN;Kego~N~D~;SsargerasS~Y~D~PALADIN;Metalac~T~D~DRUID;Magoc~Y~H~PRIEST;Semmy~T~D~WARRIOR;Madneskiller~Y~D~DRUID;Kaelis~Y~D~MAGE;Zarael~N~D~;purro~Y~D~ROGUE;BELDY.ru~T~D~MAGE;velikistrumf~Y~D~SHAMAN;Ruthelone~Y~D~DRUID;Kabash~Y~T~;Barinka~Y~D~DEATHKNIGHT;Sliane~Y~D~SHAMAN;2Ez~Y~D~WARLOCK;GG~Y~D~HUNTER;Kajsija~Y~T~;Magmaa~Y~D~MAGE;Pitbite~Y~H~PRIEST"
     },
     {
       "id": "1579500148877299920",
@@ -781,6 +461,6 @@
       "import": "GR1^1579500148877299920^1797267600^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1579500148877299920^inofe~Y~T~DRUID;Itsdarknesstime 💖💛💙~Y~D~MAGE;Roaster~Y~D~MAGE"
     }
   ],
-  "all": "GR1^1577305464142561446^1796911200^25^DRAGON SOUL ROSTER C1-C2-C3^https://discord.com/channels/897135062951276604/1535015458158153929/1577305464142561446^Empty so called Gaymer~Y~D~PRIEST;Kabash~Y~T~;Madneskiller~Y~D~DRUID;Kego~Y~D~PRIEST;Magmaa~Y~D~DRUID;Method~Y~H~PRIEST;purro~Y~D~ROGUE;mortalle~Y~D~ROGUE;awsome~Y~D~PALADIN;Zarael~Y~D~SHAMAN;Rode~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kego~Y~D~WARLOCK;Arma~Y~D~SHAMAN;Empty so called Gaymer~Y~D~WARLOCK;Madneskiller~Y~T~;Magoc~Y~D~WARRIOR;BataDrvo~N~D~;bartzen4~Y~D~PALADIN;Sepia~Y~H~PALADIN;GG~Y~D~HUNTER;2Ez~Y~H~DRUID;Lebmekani~Y~D~HUNTER;Delastia~Y~H~PALADIN;Magoc~Y~H~PRIEST;inofe~Y~H~PRIEST;GG~Y~D~WARRIOR;PARTY~Y~T~PALADIN;Kaspian~Y~H~PRIEST;Pitbite~Y~T~;PARTY~Y~T~;Kego~Y~D~SHAMAN;Empty so called Gaymer~Y~D~DRUID;Kyōka Suigetsu~Y~D~ROGUE;Kyōka Suigetsu~Y~D~DRUID;2Ez~Y~H~PALADIN;GG~Y~H~PRIEST;inofe~Y~T~DRUID;Arma~Y~D~ROGUE;Barinka~Y~T~;Akagami~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Arma~Y~D~DRUID;Akagami~Y~D~MAGE;Kajsija~Y~D~WARRIOR;Dupence~Y~D~MAGE;Metalac~Y~D~DRUID;purro~Y~T~;Kaspian~Y~D~DRUID;Barinka~Y~D~DEATHKNIGHT;Kabash~Y~D~PRIEST;Roaster~Y~D~MAGE;Kabash~Y~D~WARRIOR;Assassins~Y~D~HUNTER;Pitbite~Y~D~WARRIOR;Aleksich/Sikislava~Y~D~ROGUE;SsargerasS~Y~D~PALADIN;Bigbro~Y~D~WARRIOR;Kajsija~Y~D~ROGUE;inofe~Y~T~;Delastia~Y~D~SHAMAN;Magmaa~Y~D~SHAMAN;Barinka~Y~H~PALADIN;Magmaa~Y~D~MAGE;Kajsija~Y~D~MAGE\nGR1^1579492875488600155^1796929200^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1579492875488600155^inofe~Y~H~PRIEST;Akagami~N~D~;Sepia~Y~H~PALADIN;2Ez~Y~H~DRUID;Empty so called Gaymer~Y~D~DRUID;purro~Y~T~;Kajsija~Y~D~WARRIOR;Magoc~N~D~;Itsdarknesstime 💖💛💙~Y~D~MAGE;SsargerasS~Y~D~PALADIN;Le Panzer~N~D~;BELDY.ru~Y~D~MAGE;amulet~Y~T~DRUID;Pitbite~Y~H~PRIEST;Barinka~N~D~;Magmaa~Y~D~SHAMAN\nGR1^1579949115964522518^1797012000^25^Core 3 fresh^https://discord.com/channels/897135062951276604/1535015126803939498/1579949115964522518^Bigbro~Y~D~WARRIOR;Barinka~Y~D~DEATHKNIGHT;Gortahk~N~D~;SandStormx~Y~H~PRIEST;amulet~T~D~DRUID;Empty so called Gaymer~N~D~\nGR1^1579493189633708116^1797188400^25^FIRELANDS 25 MAN 6HC^https://discord.com/channels/897135062951276604/1516956742603243722/1579493189633708116^Kaelis~Y~D~MAGE;inofe~Y~H~PRIEST;Rode~Y~D~HUNTER;Arma~Y~T~DRUID;Nomade~Y~D~PALADIN;purro~Y~D~ROGUE;BELDY.ru~T~D~MAGE;Aleksich/Sikislava~Y~D~MAGE;Sepia~Y~H~PALADIN;Ruthelone~Y~D~DRUID;Kabash~Y~T~;Barinka~Y~D~DEATHKNIGHT;2Ez~Y~H~DRUID;Kego~N~D~;SsargerasS~Y~D~PALADIN;GG~Y~D~HUNTER;Metalac~T~D~DRUID;Kajsija~Y~T~;Magoc~Y~H~PRIEST;Magmaa~Y~D~MAGE;Semmy~T~D~WARRIOR;Madneskiller~Y~D~DRUID;Pitbite~Y~H~PRIEST\nGR1^1579500148877299920^1797267600^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1579500148877299920^inofe~Y~T~DRUID;Itsdarknesstime 💖💛💙~Y~D~MAGE;Roaster~Y~D~MAGE",
+  "all": "GR1^1579492875488600155^1796929200^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1579492875488600155^Kabash~T~D~;inofe~Y~H~PRIEST;Akagami~N~D~;Sepia~Y~H~PALADIN;2Ez~Y~H~DRUID;Empty so called Gaymer~Y~D~DRUID;purro~Y~T~;Kajsija~Y~D~WARRIOR;Magoc~N~D~;Itsdarknesstime 💖💛💙~Y~D~MAGE;SsargerasS~Y~D~PALADIN;Le Panzer~N~D~;BELDY.ru~Y~D~MAGE;Kego~T~D~HUNTER;amulet~Y~T~DRUID;Pitbite~Y~H~PRIEST;Barinka~N~D~;Magmaa~Y~D~SHAMAN\nGR1^1579949115964522518^1797012000^25^Core 3 fresh^https://discord.com/channels/897135062951276604/1535015126803939498/1579949115964522518^Bigbro~Y~D~WARRIOR;inofe~Y~H~PALADIN;Roaster~T~D~MAGE;Delastia~B~D~SHAMAN;GG~Y~D~HUNTER;liquidsoul~Y~D~DRUID;Gortahk~N~D~;Barinka~Y~D~DEATHKNIGHT;SandStormx~Y~H~PRIEST;amulet~T~D~DRUID;Empty so called Gaymer~N~D~\nGR1^1579493189633708116^1797188400^25^FIRELANDS 25 MAN 6HC^https://discord.com/channels/897135062951276604/1516956742603243722/1579493189633708116^inofe~Y~H~PRIEST;Rode~Y~D~HUNTER;Arma~Y~T~DRUID;Nomade~Y~D~PALADIN;Delastia~Y~D~SHAMAN;Aleksich/Sikislava~Y~D~MAGE;Sepia~Y~H~PALADIN;liquidsoul~Y~D~DRUID;Xantares~Y~D~HUNTER;Akagami~Y~D~MAGE;Winterss/Igwt~Y~H~PALADIN;Kego~N~D~;SsargerasS~Y~D~PALADIN;Metalac~T~D~DRUID;Magoc~Y~H~PRIEST;Semmy~T~D~WARRIOR;Madneskiller~Y~D~DRUID;Kaelis~Y~D~MAGE;Zarael~N~D~;purro~Y~D~ROGUE;BELDY.ru~T~D~MAGE;velikistrumf~Y~D~SHAMAN;Ruthelone~Y~D~DRUID;Kabash~Y~T~;Barinka~Y~D~DEATHKNIGHT;Sliane~Y~D~SHAMAN;2Ez~Y~D~WARLOCK;GG~Y~D~HUNTER;Kajsija~Y~T~;Magmaa~Y~D~MAGE;Pitbite~Y~H~PRIEST\nGR1^1579500148877299920^1797267600^25^CORE 3^https://discord.com/channels/897135062951276604/1535015126803939498/1579500148877299920^inofe~Y~T~DRUID;Itsdarknesstime 💖💛💙~Y~D~MAGE;Roaster~Y~D~MAGE",
   "problems": []
 }
