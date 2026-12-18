@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T12:28:36.026Z",
+  "updated": "2026-12-18T17:50:22.362Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -14,11 +14,17 @@
         "late": 0,
         "tentative": 0,
         "bench": 0,
-        "declined": 3,
+        "declined": 4,
         "tanks": 1,
         "healers": 2
       },
       "signups": [
+        {
+          "name": "Cozi",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
         {
           "name": "Pitbite",
           "cls": "PRIEST",
@@ -80,7 +86,7 @@
           "status": "N"
         }
       ],
-      "import": "GR1^1582803809883656264^1797706800^25^Firelands 10man 6HC^https://discord.com/channels/897135062951276604/1535015126803939498/1582803809883656264^Pitbite~Y~H~PRIEST;Madneskiller~Y~D~DRUID;Delastia~Y~D~SHAMAN;Barinka~Y~D~DEATHKNIGHT;inofe~Y~T~DRUID;Igwt~Y~H~PALADIN;Roaster~N~D~;Kego~N~D~;humanshaman~Y~D~SHAMAN;liquidsoul~N~D~"
+      "import": "GR1^1582803809883656264^1797706800^25^Firelands 10man 6HC^https://discord.com/channels/897135062951276604/1535015126803939498/1582803809883656264^Cozi~N~D~;Pitbite~Y~H~PRIEST;Madneskiller~Y~D~DRUID;Delastia~Y~D~SHAMAN;Barinka~Y~D~DEATHKNIGHT;inofe~Y~T~DRUID;Igwt~Y~H~PALADIN;Roaster~N~D~;Kego~N~D~;humanshaman~Y~D~SHAMAN;liquidsoul~N~D~"
     },
     {
       "id": "1582765967094714441",
@@ -94,21 +100,15 @@
         "late": 0,
         "tentative": 1,
         "bench": 0,
-        "declined": 1,
+        "declined": 2,
         "tanks": 0,
-        "healers": 2
+        "healers": 1
       },
       "signups": [
         {
           "name": "Pitbite",
           "cls": "WARRIOR",
           "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "inofe",
-          "cls": "PRIEST",
-          "role": "H",
           "status": "Y"
         },
         {
@@ -119,6 +119,12 @@
         },
         {
           "name": "Kego",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
+          "name": "inofe",
           "cls": "",
           "role": "D",
           "status": "N"
@@ -152,9 +158,59 @@
           "cls": "DRUID",
           "role": "D",
           "status": "Y"
+        },
+        {
+          "name": "Kabash",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
         }
       ],
-      "import": "GR1^1582765967094714441^1797706800^25^Core 2 FL^https://discord.com/channels/897135062951276604/1561382949608362055/1582765967094714441^Pitbite~Y~D~WARRIOR;inofe~Y~H~PRIEST;Arma~Y~D~DRUID;Kego~N~D~;BELDY.ru~Y~D~MAGE;purro~T~T~;Barinka~Y~D~DEATHKNIGHT;2Ez~Y~H~DRUID;Madneskiller~Y~D~DRUID"
+      "import": "GR1^1582765967094714441^1797706800^25^Core 2 FL^https://discord.com/channels/897135062951276604/1561382949608362055/1582765967094714441^Pitbite~Y~D~WARRIOR;Arma~Y~D~DRUID;Kego~N~D~;inofe~N~D~;BELDY.ru~Y~D~MAGE;purro~T~T~;Barinka~Y~D~DEATHKNIGHT;2Ez~Y~H~DRUID;Madneskiller~Y~D~DRUID;Kabash~Y~D~WARRIOR"
+    },
+    {
+      "id": "1583495053983354891",
+      "title": "Firelands 10 6HC",
+      "start": 1797876000,
+      "size": 10,
+      "link": "https://discord.com/channels/897135062951276604/1580643230653882418/1583495053983354891",
+      "leader": "Delastia",
+      "counts": {
+        "signed": 4,
+        "late": 0,
+        "tentative": 0,
+        "bench": 0,
+        "declined": 0,
+        "tanks": 0,
+        "healers": 3
+      },
+      "signups": [
+        {
+          "name": "Pitbite",
+          "cls": "PRIEST",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "humanshaman",
+          "cls": "SHAMAN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Delastia",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "2Ez",
+          "cls": "DRUID",
+          "role": "H",
+          "status": "Y"
+        }
+      ],
+      "import": "GR1^1583495053983354891^1797876000^10^Firelands 10 6HC^https://discord.com/channels/897135062951276604/1580643230653882418/1583495053983354891^Pitbite~Y~H~PRIEST;humanshaman~Y~D~SHAMAN;Delastia~Y~H~PALADIN;2Ez~Y~H~DRUID"
     },
     {
       "id": "1581806570449141862",
@@ -166,11 +222,11 @@
       "counts": {
         "signed": 29,
         "late": 0,
-        "tentative": 0,
+        "tentative": 1,
         "bench": 0,
         "declined": 3,
         "tanks": 2,
-        "healers": 6
+        "healers": 5
       },
       "signups": [
         {
@@ -194,12 +250,6 @@
         {
           "name": "Kajsija",
           "cls": "ROGUE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Arma",
-          "cls": "DRUID",
           "role": "D",
           "status": "Y"
         },
@@ -246,15 +296,15 @@
           "status": "Y"
         },
         {
-          "name": "Xy",
-          "cls": "SHAMAN",
+          "name": "Pitbite",
+          "cls": "WARRIOR",
           "role": "D",
           "status": "Y"
         },
         {
-          "name": "Pitbite",
-          "cls": "PRIEST",
-          "role": "H",
+          "name": "Xy",
+          "cls": "SHAMAN",
+          "role": "D",
           "status": "Y"
         },
         {
@@ -282,7 +332,19 @@
           "status": "Y"
         },
         {
+          "name": "Arma",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "T"
+        },
+        {
           "name": "humanshaman",
+          "cls": "SHAMAN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Gorka",
           "cls": "SHAMAN",
           "role": "D",
           "status": "Y"
@@ -366,9 +428,9 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;Arma~Y~D~DRUID;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Pitbite~Y~H~PRIEST;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;humanshaman~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Kaspian~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK"
+      "import": "GR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Pitbite~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;Arma~T~D~DRUID;humanshaman~Y~D~SHAMAN;Gorka~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Kaspian~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK"
     }
   ],
-  "all": "GR1^1582803809883656264^1797706800^25^Firelands 10man 6HC^https://discord.com/channels/897135062951276604/1535015126803939498/1582803809883656264^Pitbite~Y~H~PRIEST;Madneskiller~Y~D~DRUID;Delastia~Y~D~SHAMAN;Barinka~Y~D~DEATHKNIGHT;inofe~Y~T~DRUID;Igwt~Y~H~PALADIN;Roaster~N~D~;Kego~N~D~;humanshaman~Y~D~SHAMAN;liquidsoul~N~D~\nGR1^1582765967094714441^1797706800^25^Core 2 FL^https://discord.com/channels/897135062951276604/1561382949608362055/1582765967094714441^Pitbite~Y~D~WARRIOR;inofe~Y~H~PRIEST;Arma~Y~D~DRUID;Kego~N~D~;BELDY.ru~Y~D~MAGE;purro~T~T~;Barinka~Y~D~DEATHKNIGHT;2Ez~Y~H~DRUID;Madneskiller~Y~D~DRUID\nGR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;Arma~Y~D~DRUID;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Pitbite~Y~H~PRIEST;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;humanshaman~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Kaspian~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK",
+  "all": "GR1^1582803809883656264^1797706800^25^Firelands 10man 6HC^https://discord.com/channels/897135062951276604/1535015126803939498/1582803809883656264^Cozi~N~D~;Pitbite~Y~H~PRIEST;Madneskiller~Y~D~DRUID;Delastia~Y~D~SHAMAN;Barinka~Y~D~DEATHKNIGHT;inofe~Y~T~DRUID;Igwt~Y~H~PALADIN;Roaster~N~D~;Kego~N~D~;humanshaman~Y~D~SHAMAN;liquidsoul~N~D~\nGR1^1582765967094714441^1797706800^25^Core 2 FL^https://discord.com/channels/897135062951276604/1561382949608362055/1582765967094714441^Pitbite~Y~D~WARRIOR;Arma~Y~D~DRUID;Kego~N~D~;inofe~N~D~;BELDY.ru~Y~D~MAGE;purro~T~T~;Barinka~Y~D~DEATHKNIGHT;2Ez~Y~H~DRUID;Madneskiller~Y~D~DRUID;Kabash~Y~D~WARRIOR\nGR1^1583495053983354891^1797876000^10^Firelands 10 6HC^https://discord.com/channels/897135062951276604/1580643230653882418/1583495053983354891^Pitbite~Y~H~PRIEST;humanshaman~Y~D~SHAMAN;Delastia~Y~H~PALADIN;2Ez~Y~H~DRUID\nGR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Pitbite~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;Arma~T~D~DRUID;humanshaman~Y~D~SHAMAN;Gorka~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Kaspian~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK",
   "problems": []
 }
