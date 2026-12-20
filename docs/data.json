@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T02:16:01.080Z",
+  "updated": "2026-12-20T15:11:11.229Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -299,8 +299,96 @@
         }
       ],
       "import": "GR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Pitbite~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;Kaspian~T~D~HUNTER;Arma~T~D~DRUID;humanshaman~Y~D~SHAMAN;Gorka~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK"
+    },
+    {
+      "id": "1584146989388664956",
+      "title": "Dragon Soul 10 man core run",
+      "start": 1798304400,
+      "size": 10,
+      "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1584146989388664956",
+      "leader": "Delastia",
+      "counts": {
+        "signed": 1,
+        "late": 0,
+        "tentative": 1,
+        "bench": 0,
+        "declined": 1,
+        "tanks": 0,
+        "healers": 0
+      },
+      "signups": [
+        {
+          "name": "Roaster",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
+          "name": "Delastia",
+          "cls": "SHAMAN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Barinka",
+          "cls": "",
+          "role": "T",
+          "status": "T"
+        }
+      ],
+      "import": "GR1^1584146989388664956^1798304400^10^Dragon Soul 10 man core run^https://discord.com/channels/897135062951276604/1535015126803939498/1584146989388664956^Roaster~N~D~;Delastia~Y~D~SHAMAN;Barinka~T~T~"
+    },
+    {
+      "id": "1584148907246620715",
+      "title": "DS 10man nm run core 4",
+      "start": 1798311600,
+      "size": 25,
+      "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1584148907246620715",
+      "leader": "Delastia",
+      "counts": {
+        "signed": 3,
+        "late": 0,
+        "tentative": 1,
+        "bench": 0,
+        "declined": 1,
+        "tanks": 0,
+        "healers": 1
+      },
+      "signups": [
+        {
+          "name": "Kabash",
+          "cls": "PRIEST",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Delastia",
+          "cls": "PALADIN",
+          "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Roaster",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
+          "name": "Barinka",
+          "cls": "",
+          "role": "T",
+          "status": "T"
+        },
+        {
+          "name": "Lebmekani",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "Y"
+        }
+      ],
+      "import": "GR1^1584148907246620715^1798311600^25^DS 10man nm run core 4^https://discord.com/channels/897135062951276604/1535015126803939498/1584148907246620715^Kabash~Y~D~PRIEST;Delastia~Y~H~PALADIN;Roaster~N~D~;Barinka~T~T~;Lebmekani~Y~D~HUNTER"
     }
   ],
-  "all": "GR1^1583495053983354891^1797876000^10^Firelands 10 6HC^https://discord.com/channels/897135062951276604/1580643230653882418/1583495053983354891^Sepia~Y~H~PALADIN;siahe~Y~D~DEATHKNIGHT;Pitbite~Y~H~PRIEST;SsargerasS~Y~D~PALADIN;liquidsoul~Y~D~DRUID;humanshaman~Y~D~SHAMAN;PersePolis~N~D~;Delastia~Y~H~PALADIN;2Ez~Y~H~DRUID\nGR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Pitbite~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;Kaspian~T~D~HUNTER;Arma~T~D~DRUID;humanshaman~Y~D~SHAMAN;Gorka~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK",
+  "all": "GR1^1583495053983354891^1797876000^10^Firelands 10 6HC^https://discord.com/channels/897135062951276604/1580643230653882418/1583495053983354891^Sepia~Y~H~PALADIN;siahe~Y~D~DEATHKNIGHT;Pitbite~Y~H~PRIEST;SsargerasS~Y~D~PALADIN;liquidsoul~Y~D~DRUID;humanshaman~Y~D~SHAMAN;PersePolis~N~D~;Delastia~Y~H~PALADIN;2Ez~Y~H~DRUID\nGR1^1581806570449141862^1798052400^25^DRAGON SOUL 25 MAN NM^https://discord.com/channels/897135062951276604/1516956742603243722/1581806570449141862^Sepia~Y~H~PALADIN;Madneskiller~Y~D~HUNTER;Lebmekani~N~D~;inofe~Y~H~PRIEST;Kajsija~Y~D~ROGUE;B15e~Y~D~WARLOCK;Akagami~Y~H~PALADIN;Aleksich/Sikislava~Y~D~PALADIN;SsargerasS~Y~D~PALADIN;Dupence~Y~D~MAGE;Medeluxe~Y~D~WARRIOR;ZWAR~Y~D~WARRIOR;Pitbite~Y~D~WARRIOR;Xy~Y~D~SHAMAN;Barinka~N~D~;liquidsoul~Y~D~DRUID;Arthemissa~Y~H~PALADIN;2Ez~Y~H~DRUID;Kaspian~T~D~HUNTER;Arma~T~D~DRUID;humanshaman~Y~D~SHAMAN;Gorka~Y~D~SHAMAN;Rode~Y~D~HUNTER;Shahk~Y~D~DRUID;Bigbro~Y~D~WARRIOR;Roaster~N~D~;PersePolis~Y~D~HUNTER;Metalac~Y~D~DRUID;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;GG~Y~T~;purro~Y~D~ROGUE;BELDY.ru~Y~D~MAGE;Kego~Y~D~WARLOCK\nGR1^1584146989388664956^1798304400^10^Dragon Soul 10 man core run^https://discord.com/channels/897135062951276604/1535015126803939498/1584146989388664956^Roaster~N~D~;Delastia~Y~D~SHAMAN;Barinka~T~T~\nGR1^1584148907246620715^1798311600^25^DS 10man nm run core 4^https://discord.com/channels/897135062951276604/1535015126803939498/1584148907246620715^Kabash~Y~D~PRIEST;Delastia~Y~H~PALADIN;Roaster~N~D~;Barinka~T~T~;Lebmekani~Y~D~HUNTER",
   "problems": []
 }
