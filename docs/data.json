@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:46:11.644Z",
+  "updated": "2026-12-24T08:40:09.291Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -322,7 +322,7 @@
       "link": "https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128",
       "leader": "Magmaa",
       "counts": {
-        "signed": 4,
+        "signed": 6,
         "late": 0,
         "tentative": 1,
         "bench": 0,
@@ -356,15 +356,27 @@
           "status": "Y"
         },
         {
+          "name": "PersePolis",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "Y"
+        },
+        {
           "name": "Rott",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "GG",
           "cls": "WARRIOR",
           "role": "D",
           "status": "Y"
         }
       ],
-      "import": "GR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;tankei~Y~D~DEATHKNIGHT;Kego~Y~D~WARLOCK;Magmaa~Y~D~SHAMAN;Rott~Y~D~WARRIOR"
+      "import": "GR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;tankei~Y~D~DEATHKNIGHT;Kego~Y~D~WARLOCK;Magmaa~Y~D~SHAMAN;PersePolis~Y~D~HUNTER;Rott~Y~D~WARRIOR;GG~Y~D~WARRIOR"
     }
   ],
-  "all": "GR1^1584260122849579039^1798131600^25^Dragon Soul 10m Core 3 run^https://discord.com/channels/897135062951276604/1535015126803939498/1584260122849579039^inofe~Y~T~DRUID;Magmaa~Y~D~MAGE;Barinka~T~T~;SsargerasS~Y~D~PALADIN;tankei~Y~D~MAGE;PersePolis~Y~D~PALADIN;Pitbite~Y~H~PRIEST;Delastia~Y~D~SHAMAN;GG~Y~D~HUNTER;Cyndrax~Y~D~MAGE;Milkmyballs~Y~T~;Parecekk~N~D~;liquidsoul~Y~D~DRUID;Kabash~Y~D~PRIEST;Sepia~Y~H~PALADIN;Kajsija~Y~D~ROGUE;2Ez~Y~H~PALADIN\nGR1^1584260653198352385^1798138800^25^Dragon Soul 10m core 4^https://discord.com/channels/897135062951276604/1580643230653882418/1584260653198352385^velikistrumf~Y~D~HUNTER;GG~Y~H~PRIEST;Barinka~T~T~;Pitbite~Y~D~SHAMAN;2Ez~Y~D~WARLOCK;Magmaa~Y~D~MAGE;Kabash~Y~D~PALADIN;Aleksich~Y~D~ROGUE;inofe~Y~T~;Lebmekani~Y~D~HUNTER;Delastia~Y~H~PALADIN;Cyndrax~Y~D~MAGE;tankei~Y~D~WARRIOR;Kyōka Suigetsu~Y~D~ROGUE;SsargerasS~Y~D~DEATHKNIGHT;PersePolis~Y~T~\nGR1^1584279967297175603^1798308000^25^Dragon Soul^https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603^inofe~Y~H~PALADIN;Kaspian~Y~H~PRIEST;Dupence~Y~D~MAGE;Rott~N~D~;Zarael~Y~D~WARLOCK;Dzonixx~B~D~ROGUE;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~HUNTER;Racko1985~Y~D~PALADIN\nGR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;tankei~Y~D~DEATHKNIGHT;Kego~Y~D~WARLOCK;Magmaa~Y~D~SHAMAN;Rott~Y~D~WARRIOR",
+  "all": "GR1^1584260122849579039^1798131600^25^Dragon Soul 10m Core 3 run^https://discord.com/channels/897135062951276604/1535015126803939498/1584260122849579039^inofe~Y~T~DRUID;Magmaa~Y~D~MAGE;Barinka~T~T~;SsargerasS~Y~D~PALADIN;tankei~Y~D~MAGE;PersePolis~Y~D~PALADIN;Pitbite~Y~H~PRIEST;Delastia~Y~D~SHAMAN;GG~Y~D~HUNTER;Cyndrax~Y~D~MAGE;Milkmyballs~Y~T~;Parecekk~N~D~;liquidsoul~Y~D~DRUID;Kabash~Y~D~PRIEST;Sepia~Y~H~PALADIN;Kajsija~Y~D~ROGUE;2Ez~Y~H~PALADIN\nGR1^1584260653198352385^1798138800^25^Dragon Soul 10m core 4^https://discord.com/channels/897135062951276604/1580643230653882418/1584260653198352385^velikistrumf~Y~D~HUNTER;GG~Y~H~PRIEST;Barinka~T~T~;Pitbite~Y~D~SHAMAN;2Ez~Y~D~WARLOCK;Magmaa~Y~D~MAGE;Kabash~Y~D~PALADIN;Aleksich~Y~D~ROGUE;inofe~Y~T~;Lebmekani~Y~D~HUNTER;Delastia~Y~H~PALADIN;Cyndrax~Y~D~MAGE;tankei~Y~D~WARRIOR;Kyōka Suigetsu~Y~D~ROGUE;SsargerasS~Y~D~DEATHKNIGHT;PersePolis~Y~T~\nGR1^1584279967297175603^1798308000^25^Dragon Soul^https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603^inofe~Y~H~PALADIN;Kaspian~Y~H~PRIEST;Dupence~Y~D~MAGE;Rott~N~D~;Zarael~Y~D~WARLOCK;Dzonixx~B~D~ROGUE;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~HUNTER;Racko1985~Y~D~PALADIN\nGR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;tankei~Y~D~DEATHKNIGHT;Kego~Y~D~WARLOCK;Magmaa~Y~D~SHAMAN;PersePolis~Y~D~HUNTER;Rott~Y~D~WARRIOR;GG~Y~D~WARRIOR",
   "problems": []
 }
