@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:29:51.301Z",
+  "updated": "2026-12-26T07:46:38.033Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -90,15 +90,21 @@
       "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188",
       "leader": "Barinka",
       "counts": {
-        "signed": 5,
+        "signed": 6,
         "late": 0,
         "tentative": 0,
         "bench": 0,
         "declined": 0,
-        "tanks": 1,
+        "tanks": 2,
         "healers": 0
       },
       "signups": [
+        {
+          "name": "PersePolis",
+          "cls": "DRUID",
+          "role": "T",
+          "status": "Y"
+        },
         {
           "name": "Cozi",
           "cls": "HUNTER",
@@ -130,7 +136,7 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~"
+      "import": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~"
     },
     {
       "id": "1585429987316732128",
@@ -249,6 +255,6 @@
       "import": "GR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;Biosphere~N~D~;Madneskiller~Y~D~HUNTER;Kego~Y~D~WARLOCK;tankei~Y~D~WARRIOR;Kajsija~N~D~;Aleksich~Y~D~PALADIN;Metalac~Y~D~DRUID;Fixdots~Y~D~MAGE;Rott~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Dupence~Y~D~MAGE;PersePolis~Y~D~HUNTER;Barinka~N~D~;velikistrumf~Y~D~SHAMAN;GG~Y~D~WARRIOR"
     }
   ],
-  "all": "GR1^1584279967297175603^1798308000^25^Dragon Soul^https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603^Kaspian~Y~H~PRIEST;Dupence~Y~D~MAGE;Rott~N~D~;Zarael~Y~D~WARLOCK;fahad~Y~D~MAGE;Dzonixx~B~D~ROGUE;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~HUNTER;Racko1985~Y~D~PALADIN;inofe~N~D~\nGR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;Biosphere~N~D~;Madneskiller~Y~D~HUNTER;Kego~Y~D~WARLOCK;tankei~Y~D~WARRIOR;Kajsija~N~D~;Aleksich~Y~D~PALADIN;Metalac~Y~D~DRUID;Fixdots~Y~D~MAGE;Rott~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Dupence~Y~D~MAGE;PersePolis~Y~D~HUNTER;Barinka~N~D~;velikistrumf~Y~D~SHAMAN;GG~Y~D~WARRIOR",
+  "all": "GR1^1584279967297175603^1798308000^25^Dragon Soul^https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603^Kaspian~Y~H~PRIEST;Dupence~Y~D~MAGE;Rott~N~D~;Zarael~Y~D~WARLOCK;fahad~Y~D~MAGE;Dzonixx~B~D~ROGUE;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~HUNTER;Racko1985~Y~D~PALADIN;inofe~N~D~\nGR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1585429987316732128^1798657200^25^DRAGON SOUL 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1585429987316732128^Kabash~T~T~;Biosphere~N~D~;Madneskiller~Y~D~HUNTER;Kego~Y~D~WARLOCK;tankei~Y~D~WARRIOR;Kajsija~N~D~;Aleksich~Y~D~PALADIN;Metalac~Y~D~DRUID;Fixdots~Y~D~MAGE;Rott~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Dupence~Y~D~MAGE;PersePolis~Y~D~HUNTER;Barinka~N~D~;velikistrumf~Y~D~SHAMAN;GG~Y~D~WARRIOR",
   "problems": []
 }
