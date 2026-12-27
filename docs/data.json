@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:25:12.343Z",
+  "updated": "2026-12-27T09:20:05.384Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -78,7 +78,7 @@
       "link": "https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635",
       "leader": "Magmaa",
       "counts": {
-        "signed": 3,
+        "signed": 4,
         "late": 0,
         "tentative": 0,
         "bench": 0,
@@ -90,6 +90,12 @@
         {
           "name": "Magmaa",
           "cls": "SHAMAN",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Summerirl",
+          "cls": "WARLOCK",
           "role": "D",
           "status": "Y"
         },
@@ -106,9 +112,9 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE"
+      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE"
     }
   ],
-  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE",
+  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE",
   "problems": []
 }
