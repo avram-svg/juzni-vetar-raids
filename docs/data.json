@@ -1,87 +1,7 @@
 {
-  "updated": "2026-12-26T22:58:45.409Z",
+  "updated": "2026-12-27T02:25:12.343Z",
   "server": "897135062951276604",
   "raids": [
-    {
-      "id": "1584279967297175603",
-      "title": "Dragon Soul",
-      "start": 1798308000,
-      "size": 25,
-      "link": "https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603",
-      "leader": "Kaspian",
-      "counts": {
-        "signed": 7,
-        "late": 0,
-        "tentative": 0,
-        "bench": 1,
-        "declined": 2,
-        "tanks": 0,
-        "healers": 1
-      },
-      "signups": [
-        {
-          "name": "Kaspian",
-          "cls": "PRIEST",
-          "role": "H",
-          "status": "Y"
-        },
-        {
-          "name": "Dupence",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Rott",
-          "cls": "",
-          "role": "D",
-          "status": "N"
-        },
-        {
-          "name": "Zarael",
-          "cls": "WARLOCK",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "fahad",
-          "cls": "MAGE",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Dzonixx",
-          "cls": "ROGUE",
-          "role": "D",
-          "status": "B"
-        },
-        {
-          "name": "tankei",
-          "cls": "DEATHKNIGHT",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "PersePolis",
-          "cls": "HUNTER",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "Racko1985",
-          "cls": "PALADIN",
-          "role": "D",
-          "status": "Y"
-        },
-        {
-          "name": "inofe",
-          "cls": "",
-          "role": "D",
-          "status": "N"
-        }
-      ],
-      "import": "GR1^1584279967297175603^1798308000^25^Dragon Soul^https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603^Kaspian~Y~H~PRIEST;Dupence~Y~D~MAGE;Rott~N~D~;Zarael~Y~D~WARLOCK;fahad~Y~D~MAGE;Dzonixx~B~D~ROGUE;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~HUNTER;Racko1985~Y~D~PALADIN;inofe~N~D~"
-    },
     {
       "id": "1586043234440708188",
       "title": "DS 10N",
@@ -158,7 +78,7 @@
       "link": "https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635",
       "leader": "Magmaa",
       "counts": {
-        "signed": 1,
+        "signed": 3,
         "late": 0,
         "tentative": 0,
         "bench": 0,
@@ -172,11 +92,23 @@
           "cls": "SHAMAN",
           "role": "D",
           "status": "Y"
+        },
+        {
+          "name": "PersePolis",
+          "cls": "HUNTER",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "GG",
+          "cls": "ROGUE",
+          "role": "D",
+          "status": "Y"
         }
       ],
-      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN"
+      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE"
     }
   ],
-  "all": "GR1^1584279967297175603^1798308000^25^Dragon Soul^https://discord.com/channels/897135062951276604/1580643483847229450/1584279967297175603^Kaspian~Y~H~PRIEST;Dupence~Y~D~MAGE;Rott~N~D~;Zarael~Y~D~WARLOCK;fahad~Y~D~MAGE;Dzonixx~B~D~ROGUE;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~HUNTER;Racko1985~Y~D~PALADIN;inofe~N~D~\nGR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN",
+  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE",
   "problems": []
 }
