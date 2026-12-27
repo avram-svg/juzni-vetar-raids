@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:20:05.384Z",
+  "updated": "2026-12-27T16:31:30.476Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -10,7 +10,7 @@
       "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188",
       "leader": "Barinka",
       "counts": {
-        "signed": 8,
+        "signed": 10,
         "late": 0,
         "tentative": 0,
         "bench": 0,
@@ -62,13 +62,75 @@
           "status": "Y"
         },
         {
+          "name": "Empty so called Gaymer",
+          "cls": "WARLOCK",
+          "role": "D",
+          "status": "Y"
+        },
+        {
           "name": "Barinka",
           "cls": "",
           "role": "T",
           "status": "Y"
+        },
+        {
+          "name": "Gorka",
+          "cls": "ROGUE",
+          "role": "D",
+          "status": "Y"
         }
       ],
-      "import": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~"
+      "import": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~T~;Gorka~Y~D~ROGUE"
+    },
+    {
+      "id": "1586773030531633204",
+      "title": "Core 2",
+      "start": 1798833600,
+      "size": 25,
+      "link": "https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204",
+      "leader": "Kabash",
+      "counts": {
+        "signed": 3,
+        "late": 0,
+        "tentative": 0,
+        "bench": 1,
+        "declined": 1,
+        "tanks": 0,
+        "healers": 1
+      },
+      "signups": [
+        {
+          "name": "Kabash",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Magmaa",
+          "cls": "SHAMAN",
+          "role": "D",
+          "status": "B"
+        },
+        {
+          "name": "Kego",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
+          "name": "tankei",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "2Ez",
+          "cls": "DRUID",
+          "role": "H",
+          "status": "Y"
+        }
+      ],
+      "import": "GR1^1586773030531633204^1798833600^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204^Kabash~Y~D~WARRIOR;Magmaa~B~D~SHAMAN;Kego~N~D~;tankei~Y~D~MAGE;2Ez~Y~H~DRUID"
     },
     {
       "id": "1586499763145285635",
@@ -78,19 +140,31 @@
       "link": "https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635",
       "leader": "Magmaa",
       "counts": {
-        "signed": 4,
+        "signed": 7,
         "late": 0,
         "tentative": 0,
         "bench": 0,
         "declined": 0,
-        "tanks": 0,
+        "tanks": 1,
         "healers": 0
       },
       "signups": [
         {
+          "name": "tankei",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
           "name": "Magmaa",
           "cls": "SHAMAN",
           "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Kabash",
+          "cls": "",
+          "role": "T",
           "status": "Y"
         },
         {
@@ -106,15 +180,21 @@
           "status": "Y"
         },
         {
+          "name": "ZWAR",
+          "cls": "WARRIOR",
+          "role": "D",
+          "status": "Y"
+        },
+        {
           "name": "GG",
           "cls": "ROGUE",
           "role": "D",
           "status": "Y"
         }
       ],
-      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE"
+      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^tankei~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;ZWAR~Y~D~WARRIOR;GG~Y~D~ROGUE"
     }
   ],
-  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Barinka~Y~T~\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Magmaa~Y~D~SHAMAN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;GG~Y~D~ROGUE",
+  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~T~;Gorka~Y~D~ROGUE\nGR1^1586773030531633204^1798833600^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204^Kabash~Y~D~WARRIOR;Magmaa~B~D~SHAMAN;Kego~N~D~;tankei~Y~D~MAGE;2Ez~Y~H~DRUID\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^tankei~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;ZWAR~Y~D~WARRIOR;GG~Y~D~ROGUE",
   "problems": []
 }
