@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T00:52:54.497Z",
+  "updated": "2026-12-28T07:56:48.978Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -90,9 +90,9 @@
       "link": "https://discord.com/channels/897135062951276604/1580643483847229450/1586908034691637361",
       "leader": "Kaspian",
       "counts": {
-        "signed": 1,
+        "signed": 2,
         "late": 0,
-        "tentative": 0,
+        "tentative": 1,
         "bench": 0,
         "declined": 0,
         "tanks": 0,
@@ -100,13 +100,25 @@
       },
       "signups": [
         {
+          "name": "Roaster",
+          "cls": "MAGE",
+          "role": "D",
+          "status": "T"
+        },
+        {
+          "name": "Kyōka Suigetsu",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "Y"
+        },
+        {
           "name": "Kaspian",
           "cls": "PRIEST",
           "role": "H",
           "status": "Y"
         }
       ],
-      "import": "GR1^1586908034691637361^1798657200^10^Dragon Soul 10 man^https://discord.com/channels/897135062951276604/1580643483847229450/1586908034691637361^Kaspian~Y~H~PRIEST"
+      "import": "GR1^1586908034691637361^1798657200^10^Dragon Soul 10 man^https://discord.com/channels/897135062951276604/1580643483847229450/1586908034691637361^Roaster~T~D~MAGE;Kyōka Suigetsu~Y~D~DRUID;Kaspian~Y~H~PRIEST"
     },
     {
       "id": "1586773030531633204",
@@ -200,7 +212,7 @@
         "late": 0,
         "tentative": 0,
         "bench": 0,
-        "declined": 0,
+        "declined": 1,
         "tanks": 1,
         "healers": 1
       },
@@ -222,6 +234,12 @@
           "cls": "",
           "role": "T",
           "status": "Y"
+        },
+        {
+          "name": "Roaster",
+          "cls": "",
+          "role": "D",
+          "status": "N"
         },
         {
           "name": "Aleksich",
@@ -260,9 +278,9 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^tankei~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;Aleksich~Y~D~PALADIN;Tarrow~Y~H~PRIEST;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;ZWAR~Y~D~WARRIOR;GG~Y~D~ROGUE"
+      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^tankei~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;Roaster~N~D~;Aleksich~Y~D~PALADIN;Tarrow~Y~H~PRIEST;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;ZWAR~Y~D~WARRIOR;GG~Y~D~ROGUE"
     }
   ],
-  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~T~;Gorka~Y~D~ROGUE\nGR1^1586908034691637361^1798657200^10^Dragon Soul 10 man^https://discord.com/channels/897135062951276604/1580643483847229450/1586908034691637361^Kaspian~Y~H~PRIEST\nGR1^1586773030531633204^1798833600^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204^Kabash~Y~D~WARRIOR;Magmaa~B~D~SHAMAN;PersePolis~Y~D~PALADIN;Pitbite~Y~D~SHAMAN;Metalac~T~D~DRUID;inofe~Y~H~PRIEST;Kego~N~D~;tankei~Y~D~MAGE;BELDY.ru~Y~D~MAGE;2Ez~Y~H~DRUID\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^tankei~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;Aleksich~Y~D~PALADIN;Tarrow~Y~H~PRIEST;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;ZWAR~Y~D~WARRIOR;GG~Y~D~ROGUE",
+  "all": "GR1^1586043234440708188^1798480800^25^DS 10N^https://discord.com/channels/897135062951276604/1535015126803939498/1586043234440708188^Pitbite~Y~D~SHAMAN;PersePolis~Y~T~DRUID;Cozi~Y~D~HUNTER;Roaster~Y~D~MAGE;ZWAR~Y~D~WARRIOR;bartzen4~Y~D~PALADIN;Summerirl~Y~D~MAGE;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~T~;Gorka~Y~D~ROGUE\nGR1^1586908034691637361^1798657200^10^Dragon Soul 10 man^https://discord.com/channels/897135062951276604/1580643483847229450/1586908034691637361^Roaster~T~D~MAGE;Kyōka Suigetsu~Y~D~DRUID;Kaspian~Y~H~PRIEST\nGR1^1586773030531633204^1798833600^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204^Kabash~Y~D~WARRIOR;Magmaa~B~D~SHAMAN;PersePolis~Y~D~PALADIN;Pitbite~Y~D~SHAMAN;Metalac~T~D~DRUID;inofe~Y~H~PRIEST;Kego~N~D~;tankei~Y~D~MAGE;BELDY.ru~Y~D~MAGE;2Ez~Y~H~DRUID\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^tankei~Y~D~WARRIOR;Magmaa~Y~D~SHAMAN;Kabash~Y~T~;Roaster~N~D~;Aleksich~Y~D~PALADIN;Tarrow~Y~H~PRIEST;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;ZWAR~Y~D~WARRIOR;GG~Y~D~ROGUE",
   "problems": []
 }
