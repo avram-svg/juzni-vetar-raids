@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:48:17.769Z",
+  "updated": "2027-01-01T18:27:16.250Z",
   "server": "897135062951276604",
   "raids": [
     {
@@ -102,7 +102,7 @@
       "link": "https://discord.com/channels/897135062951276604/1535015126803939498/1587160193563762739",
       "leader": "Delastia",
       "counts": {
-        "signed": 12,
+        "signed": 13,
         "late": 0,
         "tentative": 1,
         "bench": 0,
@@ -121,6 +121,12 @@
           "name": "Kego",
           "cls": "DRUID",
           "role": "H",
+          "status": "Y"
+        },
+        {
+          "name": "Empty so called Gaymer",
+          "cls": "WARLOCK",
+          "role": "D",
           "status": "Y"
         },
         {
@@ -190,7 +196,7 @@
           "status": "Y"
         }
       ],
-      "import": "GR1^1587160193563762739^1798909200^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1535015126803939498/1587160193563762739^PersePolis~Y~T~;Kego~Y~H~DRUID;Barinka~Y~T~;tankei~Y~D~MAGE;Cozi~Y~D~HUNTER;Roaster~T~D~MAGE;Parecekk~Y~D~WARLOCK;Sepia~Y~H~PALADIN;Kabash~Y~D~PRIEST;Aleksich~Y~D~ROGUE;bartzen4~Y~D~PALADIN;inofe~Y~T~DRUID;Delastia~Y~D~SHAMAN"
+      "import": "GR1^1587160193563762739^1798909200^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1535015126803939498/1587160193563762739^PersePolis~Y~T~;Kego~Y~H~DRUID;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~T~;tankei~Y~D~MAGE;Cozi~Y~D~HUNTER;Roaster~T~D~MAGE;Parecekk~Y~D~WARLOCK;Sepia~Y~H~PALADIN;Kabash~Y~D~PRIEST;Aleksich~Y~D~ROGUE;bartzen4~Y~D~PALADIN;inofe~Y~T~DRUID;Delastia~Y~D~SHAMAN"
     },
     {
       "id": "1587160552231276606",
@@ -200,9 +206,9 @@
       "link": "https://discord.com/channels/897135062951276604/1580643230653882418/1587160552231276606",
       "leader": "Delastia",
       "counts": {
-        "signed": 9,
+        "signed": 10,
         "late": 0,
-        "tentative": 2,
+        "tentative": 3,
         "bench": 0,
         "declined": 1,
         "tanks": 1,
@@ -216,15 +222,15 @@
           "status": "Y"
         },
         {
-          "name": "inofe",
-          "cls": "",
-          "role": "T",
-          "status": "Y"
-        },
-        {
           "name": "Magmaa",
           "cls": "MAGE",
           "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "inofe",
+          "cls": "",
+          "role": "T",
           "status": "Y"
         },
         {
@@ -248,6 +254,12 @@
         {
           "name": "tankei",
           "cls": "DEATHKNIGHT",
+          "role": "D",
+          "status": "Y"
+        },
+        {
+          "name": "Empty so called Gaymer",
+          "cls": "PRIEST",
           "role": "D",
           "status": "Y"
         },
@@ -280,9 +292,15 @@
           "cls": "MAGE",
           "role": "D",
           "status": "T"
+        },
+        {
+          "name": "liquidsoul",
+          "cls": "DRUID",
+          "role": "D",
+          "status": "T"
         }
       ],
-      "import": "GR1^1587160552231276606^1798916400^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1580643230653882418/1587160552231276606^Kabash~Y~D~PALADIN;inofe~Y~T~;Magmaa~Y~D~MAGE;velikistrumf~Y~D~HUNTER;Lebmekani~Y~D~HUNTER;Aleksich~N~D~;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~MAGE;2Ez~Y~D~WARLOCK;Delastia~Y~H~PALADIN;Barinka~T~H~PALADIN;Roaster~T~D~MAGE"
+      "import": "GR1^1587160552231276606^1798916400^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1580643230653882418/1587160552231276606^Kabash~Y~D~PALADIN;Magmaa~Y~D~MAGE;inofe~Y~T~;velikistrumf~Y~D~HUNTER;Lebmekani~Y~D~HUNTER;Aleksich~N~D~;tankei~Y~D~DEATHKNIGHT;Empty so called Gaymer~Y~D~PRIEST;PersePolis~Y~D~MAGE;2Ez~Y~D~WARLOCK;Delastia~Y~H~PALADIN;Barinka~T~H~PALADIN;Roaster~T~D~MAGE;liquidsoul~T~D~DRUID"
     },
     {
       "id": "1586499763145285635",
@@ -296,7 +314,7 @@
         "late": 0,
         "tentative": 2,
         "bench": 0,
-        "declined": 1,
+        "declined": 2,
         "tanks": 1,
         "healers": 3
       },
@@ -410,6 +428,12 @@
           "status": "Y"
         },
         {
+          "name": "Delastia",
+          "cls": "",
+          "role": "D",
+          "status": "N"
+        },
+        {
           "name": "Parecekk",
           "cls": "SHAMAN",
           "role": "H",
@@ -422,7 +446,7 @@
           "status": "T"
         }
       ],
-      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Barinka~N~D~;tankei~Y~D~WARRIOR;Tarrow~Y~H~PRIEST;ZWAR~Y~D~WARRIOR;Metalac~Y~D~DRUID;GG~Y~D~ROGUE;Kego~Y~D~WARLOCK;Madneskiller~Y~D~HUNTER;iVAn~Y~D~MAGE;Pitbite~Y~H~PRIEST;Magmaa~Y~D~SHAMAN;Fohan~T~H~PALADIN;Reyku~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kabash~Y~T~;Aleksich~Y~D~PALADIN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;Parecekk~Y~H~SHAMAN;Roaster~T~D~ROGUE"
+      "import": "GR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Barinka~N~D~;tankei~Y~D~WARRIOR;Tarrow~Y~H~PRIEST;ZWAR~Y~D~WARRIOR;Metalac~Y~D~DRUID;GG~Y~D~ROGUE;Kego~Y~D~WARLOCK;Madneskiller~Y~D~HUNTER;iVAn~Y~D~MAGE;Pitbite~Y~H~PRIEST;Magmaa~Y~D~SHAMAN;Fohan~T~H~PALADIN;Reyku~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kabash~Y~T~;Aleksich~Y~D~PALADIN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;Delastia~N~D~;Parecekk~Y~H~SHAMAN;Roaster~T~D~ROGUE"
     },
     {
       "id": "1587142979712192513",
@@ -535,6 +559,6 @@
       "import": "GR1^1587142979712192513^1799082000^25^MOP ROSTER SIGN UP^https://discord.com/channels/897135062951276604/1587140066726117408/1587142979712192513^Kabash~Y~D~;PersePolis~N~D~;Metalac~Y~D~SHAMAN;Magmaa~Y~D~DRUID;Pitbite~Y~D~WARRIOR;Madneskiller~Y~T~PALADIN;Magmaa~Y~D~SHAMAN;velikistrumf~Y~H~SHAMAN;Madneskiller~Y~T~DRUID;Lebmekani~Y~D~WARLOCK;Gnomurai~Y~D~WARRIOR;Rott~Y~T~WARRIOR;GG~N~D~;Picard~Y~D~PALADIN;Metalac~Y~D~DRUID"
     }
   ],
-  "all": "GR1^1586773030531633204^1798833600^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204^Kabash~Y~D~WARRIOR;Magmaa~B~D~SHAMAN;Metalac~T~D~DRUID;Kego~N~D~;tankei~Y~D~MAGE;2Ez~Y~H~DRUID;Empty so called Gaymer~Y~D~DRUID;Pitbite~Y~D~SHAMAN;inofe~Y~H~PRIEST;purro~Y~T~;BELDY.ru~Y~D~MAGE;PersePolis~Y~D~PALADIN\nGR1^1587160193563762739^1798909200^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1535015126803939498/1587160193563762739^PersePolis~Y~T~;Kego~Y~H~DRUID;Barinka~Y~T~;tankei~Y~D~MAGE;Cozi~Y~D~HUNTER;Roaster~T~D~MAGE;Parecekk~Y~D~WARLOCK;Sepia~Y~H~PALADIN;Kabash~Y~D~PRIEST;Aleksich~Y~D~ROGUE;bartzen4~Y~D~PALADIN;inofe~Y~T~DRUID;Delastia~Y~D~SHAMAN\nGR1^1587160552231276606^1798916400^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1580643230653882418/1587160552231276606^Kabash~Y~D~PALADIN;inofe~Y~T~;Magmaa~Y~D~MAGE;velikistrumf~Y~D~HUNTER;Lebmekani~Y~D~HUNTER;Aleksich~N~D~;tankei~Y~D~DEATHKNIGHT;PersePolis~Y~D~MAGE;2Ez~Y~D~WARLOCK;Delastia~Y~H~PALADIN;Barinka~T~H~PALADIN;Roaster~T~D~MAGE\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Barinka~N~D~;tankei~Y~D~WARRIOR;Tarrow~Y~H~PRIEST;ZWAR~Y~D~WARRIOR;Metalac~Y~D~DRUID;GG~Y~D~ROGUE;Kego~Y~D~WARLOCK;Madneskiller~Y~D~HUNTER;iVAn~Y~D~MAGE;Pitbite~Y~H~PRIEST;Magmaa~Y~D~SHAMAN;Fohan~T~H~PALADIN;Reyku~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kabash~Y~T~;Aleksich~Y~D~PALADIN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;Parecekk~Y~H~SHAMAN;Roaster~T~D~ROGUE\nGR1^1587142979712192513^1799082000^25^MOP ROSTER SIGN UP^https://discord.com/channels/897135062951276604/1587140066726117408/1587142979712192513^Kabash~Y~D~;PersePolis~N~D~;Metalac~Y~D~SHAMAN;Magmaa~Y~D~DRUID;Pitbite~Y~D~WARRIOR;Madneskiller~Y~T~PALADIN;Magmaa~Y~D~SHAMAN;velikistrumf~Y~H~SHAMAN;Madneskiller~Y~T~DRUID;Lebmekani~Y~D~WARLOCK;Gnomurai~Y~D~WARRIOR;Rott~Y~T~WARRIOR;GG~N~D~;Picard~Y~D~PALADIN;Metalac~Y~D~DRUID",
+  "all": "GR1^1586773030531633204^1798833600^25^Core 2^https://discord.com/channels/897135062951276604/1561382949608362055/1586773030531633204^Kabash~Y~D~WARRIOR;Magmaa~B~D~SHAMAN;Metalac~T~D~DRUID;Kego~N~D~;tankei~Y~D~MAGE;2Ez~Y~H~DRUID;Empty so called Gaymer~Y~D~DRUID;Pitbite~Y~D~SHAMAN;inofe~Y~H~PRIEST;purro~Y~T~;BELDY.ru~Y~D~MAGE;PersePolis~Y~D~PALADIN\nGR1^1587160193563762739^1798909200^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1535015126803939498/1587160193563762739^PersePolis~Y~T~;Kego~Y~H~DRUID;Empty so called Gaymer~Y~D~WARLOCK;Barinka~Y~T~;tankei~Y~D~MAGE;Cozi~Y~D~HUNTER;Roaster~T~D~MAGE;Parecekk~Y~D~WARLOCK;Sepia~Y~H~PALADIN;Kabash~Y~D~PRIEST;Aleksich~Y~D~ROGUE;bartzen4~Y~D~PALADIN;inofe~Y~T~DRUID;Delastia~Y~D~SHAMAN\nGR1^1587160552231276606^1798916400^10^DS 10 nm clear^https://discord.com/channels/897135062951276604/1580643230653882418/1587160552231276606^Kabash~Y~D~PALADIN;Magmaa~Y~D~MAGE;inofe~Y~T~;velikistrumf~Y~D~HUNTER;Lebmekani~Y~D~HUNTER;Aleksich~N~D~;tankei~Y~D~DEATHKNIGHT;Empty so called Gaymer~Y~D~PRIEST;PersePolis~Y~D~MAGE;2Ez~Y~D~WARLOCK;Delastia~Y~H~PALADIN;Barinka~T~H~PALADIN;Roaster~T~D~MAGE;liquidsoul~T~D~DRUID\nGR1^1586499763145285635^1799002800^25^DS 25 MAN^https://discord.com/channels/897135062951276604/1516956742603243722/1586499763145285635^Barinka~N~D~;tankei~Y~D~WARRIOR;Tarrow~Y~H~PRIEST;ZWAR~Y~D~WARRIOR;Metalac~Y~D~DRUID;GG~Y~D~ROGUE;Kego~Y~D~WARLOCK;Madneskiller~Y~D~HUNTER;iVAn~Y~D~MAGE;Pitbite~Y~H~PRIEST;Magmaa~Y~D~SHAMAN;Fohan~T~H~PALADIN;Reyku~Y~D~HUNTER;Rott~Y~D~WARRIOR;Kabash~Y~T~;Aleksich~Y~D~PALADIN;Summerirl~Y~D~WARLOCK;PersePolis~Y~D~HUNTER;Delastia~N~D~;Parecekk~Y~H~SHAMAN;Roaster~T~D~ROGUE\nGR1^1587142979712192513^1799082000^25^MOP ROSTER SIGN UP^https://discord.com/channels/897135062951276604/1587140066726117408/1587142979712192513^Kabash~Y~D~;PersePolis~N~D~;Metalac~Y~D~SHAMAN;Magmaa~Y~D~DRUID;Pitbite~Y~D~WARRIOR;Madneskiller~Y~T~PALADIN;Magmaa~Y~D~SHAMAN;velikistrumf~Y~H~SHAMAN;Madneskiller~Y~T~DRUID;Lebmekani~Y~D~WARLOCK;Gnomurai~Y~D~WARRIOR;Rott~Y~T~WARRIOR;GG~N~D~;Picard~Y~D~PALADIN;Metalac~Y~D~DRUID",
   "problems": []
 }
